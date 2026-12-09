@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Josefin Sans", sans-serif;
+    scroll-behavior: smooth;
+}
+
+nav {
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    color: white;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.left {
+    width: 20%;
+   display: flex;
+   align-items: center;
+   gap: 10px;
+}
+
+.left img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.left span {
+    color: white;
+    font-size: 20px;
+    vertical-align: middle;
+    text-align: center;
+}
+
+.middle {
+    width: 55%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+}
+.middle a{
+    height: 100%;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    position: relative; 
+}
+.middle a:hover::after,.middle a:hover::after{
+    width: 100%;
+    height: 5px;
+    background-color: #7579FE;
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    content: "";
+}
+.right{
+     width: 25%;
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+}
+.btn-1{
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    background-color: #7579FE;
+    color: white;
+    font-size: 18px;
+}
+.btn-1:hover{
+    background-color: white;
+    color: #7579FE; 
+    font-weight: 700;
+}
+
+ /* _______________nav completed___________________________________________________________hero sec started */
+
+ .hero{
+    width: 95%;
+    height: 600px;
+    margin: 0 auto;
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+ }
+ .hero-right{
+width: 45%;
+height: 100%;
+
+animation-name: slide-left;
+animation-duration: 3s;
+animation-delay: 0.2s;
+ }
+ .hero-right img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+ }
+ .hero-left{
+    width: 45%;
+    margin-left: 30px;
+
+    animation-name: slide-right;
+animation-duration: 3s;
+animation-delay: 0.2s;
+ }
+ .hero-left h1{
+color: black;
+font-size: 6rem;
+font-weight: 900;
+ }
+  .hero-left p{
+color: black;
+font-size: 1.3rem;
+font-weight: 500;
+ }
+ @keyframes slide-left{
+    from{
+        transform: translateX(200px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+ }
+
+  @keyframes slide-right{
+    from{
+        transform: translateX(-200px);
+        opacity: 0;
+    }
+    to{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+ }
+ .btn-2{
+    background: linear-gradient(to right, #AB2DF1, #7C6FFD);
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 190px;
+    height: 50px;
+    margin-top: 30px;
+}
+.btn-2:hover{
+     background: linear-gradient(to left, #AB2DF1, #7C6FFD);
+    color: white;
+    border: none;
+}
+/* ______________________hero sec completed____________________________________________skills sec started */
+
+
