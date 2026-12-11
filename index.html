@@ -5,9 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cristian</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
 </head>
 
 <body>
@@ -18,10 +17,11 @@
             <span>Cristian Muñoz</span>
         </div>
         <div class="middle">
-            <a href="" class="active">Home</a>
-            <a href="" class="active">Skills</a>
-            <a href="" class="active">Portfolio</a>
-            <a href="" class="active">Blog</a>
+            <a href="#Home">Home</a>
+            <a href="#Skills">Skills</a>
+             <a href="#aboutus">About us</a>
+            <a href="">Portfolio</a>
+           
         </div>
         <div class="right">
             <button class="btn-1">Contact me</button>
@@ -30,20 +30,21 @@
 
     <!-- _______________nav completed___________________________________________________________hero sec started -->
 
-    <section class="hero">
+    <section id="Home">
 
         <div class="hero-left">
-            <h1>Hi, I am  <img class="lines" src="./pics/Highlight_05.svg" alt="lines"> 
-                <br>Cristian 🎨 </h1>
-            <p>I am a UI/UX Designer, I like to make interfaces simple and 
-                aesthetically pleasing for users; The idea is 
-                not to create an interface for creating it, it is that users 
-                 prefer you because your product is easy to use.</p>
+            <h1>Hi, I am <img class="lines" src="./pics/Highlight_05.svg" alt="lines">
+                <br>Cristian 🎨
+            </h1>
+            <p>I am a UI/UX Designer, I like to make interfaces simple and
+                aesthetically pleasing for users; The idea is
+                not to create an interface for creating it, it is that users
+                prefer you because your product is easy to use.</p>
 
-                 <button class="btn-2">¡Contact Me!</button>
+            <button class="btn-2">¡Contact Me!</button>
         </div>
 
-        
+
 
         <div class="hero-right">
             <img src="./pics/hero.png" alt="">
@@ -52,7 +53,74 @@
 
     <!-- ______________________hero sec completed____________________________________________skills sec started -->
 
-    
+    <section id="Skills">
+
+        <h1 class="heading">Skills</h1>
+        <div class="line"></div>
+
+        <div class="skill-container">
+
+            <div class="skill">
+                <div class="circle" style="--progress:90;">
+                    <span>90%</span>
+                </div>
+                <p>Figma/ <br>Adobe XD</p>
+            </div>
+            <div class="skill">
+                <div class="circle" style="--progress:80;">
+                    <span>80%</span>
+                </div>
+                <p>UI Designing</p>
+            </div>
+
+            <div class="skill">
+                <div class="circle" style="--progress:80;">
+                    <span>80%</span>
+                </div>
+                <p>Information <br>
+                    architecture</p>
+            </div>
+            <div class="skill">
+                <div class="circle" style="--progress:70;">
+                    <span>70%</span>
+                </div>
+                <p>UX <br>Designing</p>
+            </div>
+
+            <div class="row-divider"></div>
+
+            <div class="skill">
+                <div class="circle" style="--progress:70;">
+                    <span>70%</span>
+                </div>
+                <p>Prototyping</p>
+            </div>
+            <div class="skill">
+                <div class="circle" style="--progress:70;">
+                    <span>70%</span>
+                </div>
+                <p>Box <br>Model</p>
+            </div>
+            <div class="skill">
+                <div class="circle" style="--progress:70;">
+                    <span>70%</span>
+                </div>
+                <p>Bussiness Model <br>
+                    Canvas</p>
+            </div>
+            <div class="skill">
+                <div class="circle" style="--progress:70;">
+                    <span>70%</span>
+                </div>
+                <p>Designing <br>Systems</p>
+            </div>
+        </div>
+    </section>
+
+<!-- _____________________________skills sec completed_________________about sec started_______________________________ -->
+
+
+    <section id="aboutus"></section>
 
 
 
@@ -60,9 +128,7 @@
 
 
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-        crossorigin="anonymous"></script>
+  
 </body>
 
 </html>

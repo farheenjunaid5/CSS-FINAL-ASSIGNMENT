@@ -98,7 +98,7 @@ nav {
 
 /* _______________nav completed___________________________________________________________hero sec started */
 
-.hero {
+#Home {
     width: 95%;
     height: 600px;
     margin: 0 auto;
@@ -186,3 +186,86 @@ nav {
 }
 
 /* ______________________hero sec completed____________________________________________skills sec started */
+#Skills{
+    width: 95%;
+    margin: 50px auto;
+    padding: 20px 0;
+    position: relative;
+    overflow: hidden;
+
+}
+.heading{
+    text-align: left;
+    margin: 50px 30px;
+    font-size: 4.5rem;
+    font-weight: 800;
+  
+    background: linear-gradient(to right, #AB2DF1, #7579FE, #7C6FFD);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+    
+}
+.line{
+     background: linear-gradient(to right, #AB2DF1, #7579FE, #7C6FFD);
+     width: 95%;
+     height: 3px;
+     margin-bottom: 60px;
+}
+.skill-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    row-gap: 35px;
+    column-gap: 20px;
+    text-align: center;
+}
+.skill{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.circle{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+     background: conic-gradient(
+        from -45deg,
+        #7774f5 calc(var(--progress) * 1%),
+        #eeeefe 0
+    );
+}
+.circle::before {
+    content: "";
+    width: 78%;
+    height: 78%;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.circle span {
+    position: relative;
+    font-size: 32px;
+    font-weight: bold;
+    color: #50505b;
+}
+
+.skill p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #34343d;
+}
+.row-divider {
+    grid-column: 1 / -1;
+
+     background: linear-gradient(to right, #AB2DF1, #7579FE, #7C6FFD);
+     width: 95%;
+     height: 1px;
+}
+/* _____________________________skills sec completed_________________about sec started_______________________________ */
+
