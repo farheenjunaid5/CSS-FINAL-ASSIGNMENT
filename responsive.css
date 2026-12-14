@@ -1,0 +1,655 @@
+@media (max-width: 1200px) {
+
+    nav {
+        padding: 0 25px;
+    }
+
+    .middle {
+        gap: 25px;
+    }
+
+    .middle a {
+        font-size: 18px;
+    }
+
+    .hero-left h1 {
+        font-size: 5rem;
+    }
+
+    .hero-left p {
+        font-size: 1.1rem;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .circle {
+        width: 130px;
+        height: 130px;
+    }
+
+    .box {
+        width: 80%;
+    }
+
+    .box5 {
+        width: 270px;
+    }
+
+    .box5 h3 {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 992px) {
+
+    nav {
+        width: 95%;
+        padding: 0 20px;
+    }
+
+    .left {
+        width: 25%;
+    }
+
+    .left span {
+        font-size: 16px;
+    }
+
+    .middle {
+        width: 50%;
+        gap: 18px;
+    }
+
+    .middle a {
+        font-size: 16px;
+    }
+
+    .right {
+        width: 25%;
+    }
+
+    .btn-1 {
+        width: 105px;
+        font-size: 15px;
+    }
+
+    #Home {
+        height: auto;
+        min-height: 500px;
+        gap: 20px;
+    }
+
+    .hero-left {
+        width: 50%;
+        margin-left: 10px;
+    }
+
+    .hero-right {
+        width: 50%;
+        height: 480px;
+    }
+
+    .hero-left h1 {
+        font-size: 4rem;
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+    }
+
+    .btn-2 {
+        width: 170px;
+        height: 50px;
+        padding: 10px 20px;
+        font-size: 17px;
+    }
+
+    .arrow {
+        width: 120px;
+        top: 40px;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .heading {
+        font-size: 3.8rem;
+    }
+
+    #blog {
+        height: auto;
+        min-height: 700px;
+        padding-bottom: 50px;
+        background-size: cover;
+    }
+
+    .box {
+        width: 85%;
+        height: auto;
+        min-height: 350px;
+        margin: 100px auto;
+        padding: 30px 10px;
+    }
+
+    .box1,
+    .box3 {
+        width: 90px;
+        height: 90px;
+        margin: 0;
+    }
+
+    .box2 {
+        width: 30%;
+        height: auto;
+        margin: 0;
+    }
+
+    .item h2,
+    .item2 h2 {
+        font-size: 2.3rem;
+        margin: 10px 0;
+    }
+
+    .item p,
+    .item2 p {
+        margin: 0;
+    }
+
+    .threeline {
+        width: 150px;
+        height: 150px;
+        right: 20px;
+    }
+
+    #portfolio {
+        height: auto;
+    }
+
+    .image-group,
+    .image-group2 {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .box5 {
+        width: 280px;
+        margin-right: 0;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .left {
+        width: 50%;
+    }
+
+    .middle {
+        width: 100%;
+        height: 45px;
+        order: 3;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .middle a {
+        font-size: 16px;
+    }
+
+    .right {
+        width: 40%;
+    }
+
+    #Home {
+        flex-direction: column;
+        height: auto;
+        margin-top: 50px;
+        gap: 30px;
+    }
+
+    .hero-left {
+        width: 90%;
+        margin: 0;
+    }
+
+    .hero-right {
+        width: 90%;
+        height: 450px;
+    }
+
+    .hero-left h1 {
+        font-size: 4.5rem;
+    }
+
+    .hero-left p {
+        font-size: 1.1rem;
+    }
+
+    .head {
+        flex-wrap: wrap;
+    }
+
+
+    #Skills {
+        width: 90%;
+    }
+
+    .heading {
+        font-size: 3.5rem;
+        margin: 30px 10px;
+    }
+
+    .skill-lines {
+        width: 110px;
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .circle {
+        width: 120px;
+        height: 120px;
+    }
+
+    .circle span {
+        font-size: 26px;
+    }
+
+    .skill p {
+        font-size: 19px;
+    }
+
+
+    #blog h1 {
+        font-size: 3.5rem;
+    }
+
+    .box {
+        width: 90%;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .box2 {
+        width: 35%;
+    }
+
+    .pattern {
+        width: 70px;
+        height: 70px;
+        right: 10px;
+    }
+
+    .pattern1 {
+        width: 70px;
+        height: 70px;
+    }
+
+
+    #portfolio {
+        width: 95%;
+    }
+
+    #portfolio h1 {
+        font-size: 3.5rem;
+    }
+
+    .image-group,
+    .image-group2 {
+        justify-content: center;
+    }
+
+    .box5 {
+        width: 280px;
+    }
+
+}
+@media (max-width: 576px) {
+
+    nav {
+        width: 95%;
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    .left {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .right {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .middle {
+        gap: 15px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+
+    .middle a {
+        font-size: 14px;
+        padding: 8px 0;
+    }
+
+    .btn-1 {
+        width: 130px;
+    }
+
+    #Home {
+        width: 90%;
+        margin-top: 40px;
+    }
+
+    .hero-left {
+        width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 3rem;
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .hero-right {
+        width: 100%;
+        height: 350px;
+    }
+
+    .lines {
+        width: 55px;
+    }
+
+    .btn-2 {
+        width: 160px;
+        font-size: 16px;
+    }
+
+    .arrow {
+        width: 90px;
+        top: 30px;
+    }
+
+    #Skills {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .heading {
+        font-size: 3rem;
+        margin: 25px 5px;
+    }
+
+    .skill-lines {
+        width: 80px;
+        right: 0;
+    }
+
+    .skill-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px 10px;
+    }
+
+    .circle {
+        width: 100px;
+        height: 100px;
+    }
+
+    .circle span {
+        font-size: 22px;
+    }
+
+    .skill p {
+        font-size: 16px;
+    }
+
+    .line,
+    .row-divider,
+    .line2 {
+        width: 100%;
+    }
+
+    #blog {
+        min-height: auto;
+        padding-bottom: 30px;
+        background-attachment: scroll;
+    }
+
+    #blog h1 {
+        font-size: 2.8rem;
+        padding-top: 50px;
+    }
+
+    .box {
+        width: 90%;
+        height: auto;
+        margin: 70px auto;
+        flex-direction: column;
+        padding: 30px 15px;
+        gap: 30px;
+    }
+
+    .box1,
+    .box3 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .box2 {
+        width: 75%;
+        height: auto;
+    }
+
+    .item,
+    .item2 {
+        text-align: center;
+    }
+
+    .item h2,
+    .item2 h2 {
+        font-size: 2rem;
+    }
+
+    .item p,
+    .item2 p {
+        font-size: 15px;
+    }
+
+    .threeline {
+        width: 90px;
+        height: 90px;
+        right: 5px;
+        top: 10%;
+    }
+
+    .pattern {
+        width: 60px;
+        height: 60px;
+        bottom: 5%;
+    }
+
+    .pattern1 {
+        width: 55px;
+        height: 55px;
+    }
+
+    #portfolio {
+        width: 90%;
+        height: auto;
+        margin: 40px auto;
+    }
+
+    #portfolio h1 {
+        font-size: 3rem;
+        margin-left: 10px;
+    }
+
+    #portfolio > img {
+        width: 100px;
+        height: auto;
+        margin-left: 50px;
+        margin-top: -30px;
+    }
+
+    .image-group,
+    .image-group2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .box5 {
+        width: 100%;
+        max-width: 320px;
+        height: 300px;
+        margin: 0 auto 30px;
+    }
+
+    .box5 img {
+        width: 90%;
+        height: 170px;
+        top: 10px;
+        bottom: auto;
+        left: 5%;
+        object-fit: contain;
+    }
+
+    .box5 h3 {
+        font-size: 1.4rem;
+        margin-top: 0;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    .box5 h4 {
+        font-size: 1rem;
+        padding: 8px 10px 0;
+        text-align: center;
+    }
+
+    .texthead {
+        width: 100%;
+        margin-top: 190px;
+        text-align: center;
+    }
+
+    .footer {
+        height: 130px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .footer center img {
+        width: 160px;
+        height: auto;
+    }
+
+    .footer p {
+        font-size: 12px;
+    }
+
+    .pattern5 {
+        width: 60px;
+        height: 60px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .middle {
+        gap: 10px;
+    }
+
+    .middle a {
+        font-size: 13px;
+    }
+
+    .hero-left h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-right {
+        height: 280px;
+    }
+
+    .arrow {
+        width: 70px;
+    }
+
+    .circle {
+        width: 85px;
+        height: 85px;
+    }
+
+    .circle span {
+        font-size: 19px;
+    }
+
+    .skill p {
+        font-size: 14px;
+    }
+
+    .heading {
+        font-size: 2.5rem;
+    }
+
+
+    #blog h1 {
+        font-size: 2.3rem;
+    }
+
+    .box2 {
+        width: 85%;
+    }
+
+    #portfolio h1 {
+        font-size: 2.5rem;
+    }
+
+    .box5 {
+        height: 280px;
+    }
+
+    .box5 img {
+        height: 150px;
+    }
+
+    .texthead {
+        margin-top: 170px;
+    }
+
+    .box5 h3 {
+        font-size: 1.2rem;
+    }
+
+    .box5 h4 {
+        font-size: 0.9rem;
+    }
+
+    .pattern5 {
+        width: 45px;
+        height: 45px;
+    }
+
+    .footer p {
+        font-size: 10px;
+    }
+
+}
